@@ -18,6 +18,6 @@ When there is a newer version, the app downloads it and shows **Update ready, re
 
 - Logs, settings and sims are kept on your computer, in `%LOCALAPPDATA%\SimcAnalyzer`. They stay there if you remove the app.
 - For the log part, turn on **Advanced Combat Logging** in the game's settings and write `/combatlog` when the raid starts.
-- Sims need SimulationCraft, which the app downloads with the [GitHub CLI](https://cli.github.com/). Install it and run `gh auth login` once. The log part works without it.
+- The app downloads the newest [SimulationCraft](https://github.com/Badwolfpup/simc-nightly) by itself, about 16 MB, and looks for a newer one each time it starts.
 
 LogCraft is a hobby project. It isn't made or endorsed by Blizzard Entertainment, SimulationCraft or Warcraft Logs.
