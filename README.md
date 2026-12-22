@@ -4,6 +4,13 @@
 
 A Windows app for World of Warcraft raiders. It reads the combat log on your own computer and shows what killed you and what you could have used, and it sims your gear, drops and talents with [SimulationCraft](https://www.simulationcraft.org/).
 
+## What it does
+
+- **After a pull:** the first deaths side by side, what each player had left to use, and a replay of each, in your own video or as positions on the map.
+- **Your DPS:** when you stopped casting, what the boss did then, and your cooldowns beside those in other players' logs. For now there are such numbers for Ula'tek on Mythic.
+- **Your deaths and the raid:** what killed you through the night, and every player in every pull.
+- **Sims:** compare the gear in your bags, find the drops and bosses that give you the most, and try gems, enchants and talents.
+
 ## Install
 
 1. Download [LogCraft-win-Setup.exe](https://github.com/Badwolfpup/LogCraft/releases/latest/download/LogCraft-win-Setup.exe) and run it.
@@ -12,7 +19,7 @@ A Windows app for World of Warcraft raiders. It reads the combat log on your own
 
 You can also use [LogCraft-win-Portable.zip](https://github.com/Badwolfpup/LogCraft/releases/latest/download/LogCraft-win-Portable.zip), which needs no installing. Unpack it anywhere and start `LogCraft.exe`.
 
-When there is a newer version, the app downloads it and shows **Update ready, restart** at the top.
+When there is a newer version, the app downloads it and shows **Update ready, restart** at the bottom of the menu.
 
 ## Good to know
 
