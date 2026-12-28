@@ -30,4 +30,4 @@ When there is a newer version, the app downloads it and shows **Update ready, re
 - For the log part, turn on **Advanced Combat Logging** in the game's settings and write `/combatlog` when the raid starts.
 - The app downloads the newest [SimulationCraft](https://github.com/Badwolfpup/simc-nightly) by itself, about 16 MB, and looks for a newer one each time it starts.
 
-LogCraft is a hobby project. It isn't made or endorsed by Blizzard Entertainment, SimulationCraft or Warcraft Logs.
+LogCraft is a hobby project. It isn't made or endorsed by Blizzard Entertainment or SimulationCraft.
