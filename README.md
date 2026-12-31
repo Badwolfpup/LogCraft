@@ -23,6 +23,15 @@ You can also use [LogCraft-win-Portable.zip](https://github.com/Badwolfpup/LogCr
 
 When there is a newer version, the app downloads it and shows **Update ready, restart** at the bottom of the menu.
 
+## If something goes wrong
+
+- The question mark at the top right of the app says what the page you are on shows. **Something isn't working?** in it, and **How to fix it** beside an error, show what to do step by step.
+- **"Access is denied", or SimC, item data or pictures that don't get here:** an antivirus most likely stops the new files. Press **Try again** first. If that doesn't help, open Windows Security, **Virus & threat protection**, **Manage settings**, **Add or remove exclusions**, **Add an exclusion**, **Folder**, and add both of these folders, one at a time. Paste each one in the box beside Folder:
+  - `%LOCALAPPDATA%\SimcAnalyzer`
+  - `%LOCALAPPDATA%\LogCraft`
+
+  Windows no longer checks what is in them, so only do it if you downloaded LogCraft from this page.
+
 ## Good to know
 
 - Logs, settings and sims are kept on your computer, in `%LOCALAPPDATA%\SimcAnalyzer`. They stay there if you remove the app.
