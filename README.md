@@ -10,7 +10,7 @@ A Windows app for World of Warcraft raiders. It reads the combat log on your own
 - **Your DPS:** when you stopped casting, what the boss did then, and your cooldowns beside those in other players' logs. For now there are such numbers for Ula'tek on Mythic.
 - **Your deaths and the raid:** what killed you through the night, and every player in every pull.
 - **Interrupts:** who stopped which cast, and which ones got through.
-- **Sharing:** share a raid night with your guild, live or afterwards, so that everyone can look at it in the app. With a guild code, also your videos of the pulls.
+- **Sharing:** share a raid night with your guild, live or afterwards, so that everyone can look at it in the app. Videos of the pulls too. Your rank in the guild decides what you may do, and the officers choose it.
 - **Sims:** compare talent builds in different fights, the gear in your bags and the items in your Great Vault, find the drops and bosses that give you the most, and try gems, enchants and combinations of talents.
 
 ## Install
@@ -35,8 +35,9 @@ When there is a newer version, the app downloads it and shows **Update ready, re
 ## Good to know
 
 - Logs, settings and sims are kept on your computer, in `%LOCALAPPDATA%\SimcAnalyzer`. They stay there if you remove the app.
-- Nothing is shared unless you turn it on for a night or a live log. What is shared then is that night's pulls, with the names, gear and talents of the raid. There is no login: anyone with the app can open a shared night. The oldest ones are deleted when the space runs out.
-- Videos are only uploaded if you choose it, and only those with the guild's code can watch them. The sound comes along as it was recorded, also your microphone if you record it.
+- Nothing is shared unless you turn it on for a night or a live log. What is shared then is that night's pulls, with the names, gear and talents of the raid. You choose whether anyone can read it or only the guild. Uploading needs a login with Battle.net and a character in the guild. The oldest ones are deleted when the space runs out.
+- Videos are only uploaded if you choose it, and only members of the guild whose rank may watch videos can see them. The sound comes along as it was recorded, also your microphone if you record it.
+- Reading public logs, your own logs and sims need no login. What is kept about you when you log in is told in the app, where you can also delete it: press your name at the top of the menu.
 - For the log part, turn on **Advanced Combat Logging** in the game's settings and write `/combatlog` when the raid starts.
 - The app downloads the newest [SimulationCraft](https://github.com/Badwolfpup/simc-nightly) by itself, about 16 MB, and looks for a newer one each time it starts.
 
